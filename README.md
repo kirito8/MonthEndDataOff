@@ -109,8 +109,6 @@ powershell -ExecutionPolicy Bypass -File .\build.ps1
 
 构建步骤：日期测试 → aapt2 资源编译 → JDK 编译 → R8 压缩/dex → aapt2 资源优化 → zipalign → apksigner。
 
-签名密钥、`signing/`、`build/`、`dist/` 均已加入 `.gitignore`，不会进入仓库。
-
 ## 限制
 
 - 必须已 root，并允许本应用永久使用 root。
@@ -118,4 +116,4 @@ powershell -ExecutionPolicy Bypass -File .\build.ps1
 - 在系统设置中“强行停止”应用会清除闹钟，重新打开应用后才会恢复。
 - `svc data disable` 控制系统移动数据，不关闭 Wi-Fi；双卡时不是按单张 SIM 卡分别控制。
 - 不同品牌的电话服务实现可能不同，失败时界面会显示 `su exit`、`svc exit` 和 `mobile_data` 调试信息。
-- `releases/` 中的 APK 由维护者私钥签名；本地构建默认使用调试签名，不能覆盖安装维护者发布的 APK。
+- `releases/` 中的 APK 由本人私钥签名；本地构建默认使用调试签名，不能覆盖安装本人发布的 APK。
