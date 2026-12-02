@@ -1,0 +1,11 @@
+build/
+dist/
+signing/
+libs/
+assets/
+*.jks
+*.keystore
+*.idsig
+.env
+local.properties
+*.log

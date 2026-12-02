@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">月末关数据</string>
+
+    <string name="eyebrow">MONTH-END GUARD  ·  ROOT</string>
+    <string name="title">月末关数据</string>
+    <string name="subtitle">每月最后一天 23:50，静默关闭移动数据。</string>
+
+    <string name="next_run_label">NEXT RUN</string>
+    <string name="next_run_empty">正在计算下一次执行时间…</string>
+    <string name="next_run_hint_exact">精确闹钟已启用；即使锁屏，也会在计划时间执行。</string>
+    <string name="next_run_hint_inexact">精确闹钟未授权；系统可能延后执行，建议先授权。</string>
+    <string name="last_action_label">最近执行</string>
+    <string name="last_action_empty">尚无执行记录。建议先点一次“立即关闭”完成 Root 授权。</string>
+
+    <string name="actions_label">立即操作</string>
+    <string name="disable_now">立即关闭移动数据</string>
+    <string name="debug_one_minute">1 分钟后自动关闭（调试）</string>
+    <string name="enable_now">恢复移动数据（调试）</string>
+    <string name="action_hint">首次点击会弹出 Root 授权，请选择“永久允许”。关闭后可用下方按钮恢复。</string>
+    <string name="debug_scheduled">已安排 %1$s 自动关闭；请确认 Root 已永久授权并立即息屏</string>
+    <string name="debug_needs_exact">请先授予精确闹钟权限，再测试息屏关闭</string>
+    <string name="debug_schedule_failed">无法安排调试闹钟</string>
+    <string name="debug_source">调试</string>
+    <string name="result_label">ROOT / DEBUG OUTPUT</string>
+
+    <string name="conditions_label">运行条件</string>
+    <string name="exact_alarm_granted">精确闹钟：已授权</string>
+    <string name="exact_alarm_missing">精确闹钟：未授权，23:50 可能延迟</string>
+    <string name="grant_exact_alarm">授予精确闹钟权限</string>
+    <string name="root_unknown">Root：等待首次授权验证</string>
+    <string name="root_verified">Root：已验证</string>
+    <string name="footer_note">如果 ROM 有严格的省电或自启动限制，请允许本应用后台运行。\n实际执行命令：svc data disable / enable</string>
+
+    <string name="working_disable">正在请求 Root 并关闭数据…</string>
+    <string name="working_enable">正在请求 Root 并恢复数据…</string>
+    <string name="action_success_disable">移动数据关闭命令已执行</string>
+    <string name="action_success_enable">移动数据恢复命令已执行</string>
+    <string name="action_failed">执行失败，请查看下方输出</string>
+    <string name="permission_unavailable">无法打开精确闹钟设置，请到系统设置中手动授权</string>
+    <string name="auto_source">自动</string>
+    <string name="manual_source">手动</string>
+    <string name="action_success">成功</string>
+    <string name="action_failure">失败</string>
+</resources>

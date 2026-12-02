@@ -1,0 +1,3 @@
+-keep class com.yaozheng.monthendataoff.MainActivity { *; }
+-keep class com.yaozheng.monthendataoff.AlarmReceiver { *; }
+-keep class com.yaozheng.monthendataoff.BootReceiver { *; }
